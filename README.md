@@ -1,5 +1,9 @@
 # AI 短剧技能包 · AI Short Drama Skills
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![Skills](https://img.shields.io/badge/skills-6-blue)
+![Tools](https://img.shields.io/badge/tools-Doubao%20%7C%20Jimeng%20%7C%20Kling-blue)
+
 一套给 AI 短剧做的 Agent Skills（智能体技能包），覆盖从剧本到发布的一整条流水线：写剧本、画分镜、定角色、写视频提示词、剪辑导出、发布复盘。
 
 A bundle of Agent Skills for AI-assisted vertical short-drama production: script, storyboard, character art, video prompts, editing/export, and publishing/review.
